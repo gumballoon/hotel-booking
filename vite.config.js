@@ -7,6 +7,8 @@ import svgLoader from 'vite-svg-loader'
 
 // https://vite.dev/config/
 export default defineConfig({
+  // GitHub Pages serves the site from /hotel-booking/
+  base: '/hotel-booking/',
   plugins: [
     vue(),
     vueDevTools(),
