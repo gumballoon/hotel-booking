@@ -1,6 +1,6 @@
 # Hotel Booking Confirmation - Frontend Mentor
 
-A responsive guest portal for Maison Soleil, a small guesthouse in Cassis, built with Vue 3. It started from the single-page Frontend Mentor challenge and was extended into a multi-page app with routing, shared state, a live weather widget and a guest–host chat.
+A responsive guest portal for Maison Soleil, a small guesthouse in Cassis, built with Vue 3. It started from the single-page Frontend Mentor challenge and was extended into a multi-page app with routing, shared state, a live weather widget and a guest–host chat. Built by hand without AI as a way to get back to the roots of programming, with AI used only afterwards for a final review.
 
 ## Challenge Overview
 
