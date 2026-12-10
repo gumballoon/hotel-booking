@@ -30,7 +30,7 @@ This project also serves as a portfolio demonstration showcasing:
 - Arrival, Wi-Fi and breakfast cards, with alternating image layouts on desktop
 
 ### The House
-- Image carousel with arrows and dots
+- Image carousel with arrows, dots and left/right arrow-key navigation
 - House-manual quick facts
 - Tabbed "Practicalities" cards (keys, parking, laundry)
 
@@ -52,7 +52,7 @@ This project also serves as a portfolio demonstration showcasing:
 - "Today in Cassis" weather widget whose color and icon change with the forecast
 - Toast feedback for actions (print receipt, add to calendar, download manual, open in Maps, send note)
 - Hover and focus states for interactive elements
-- Keyboard-friendly controls, labelled buttons and screen-reader announcements for toasts
+- Keyboard-friendly controls (including arrow keys on the carousels), labelled buttons and screen-reader announcements for toasts
 
 ## Built With
 

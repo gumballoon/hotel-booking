@@ -2,23 +2,21 @@
   <div
     :style="{ backgroundImage: `url(${JSON.stringify(selectedItem.image)})` }"
     class="carousel-generic"
+    tabindex="0"
+    role="region"
+    aria-roledescription="carousel"
+    :aria-label="label"
+    @keydown.left.prevent="showPrevious"
+    @keydown.right.prevent="showNext"
   >
     <!-- Navigation Arrows -->
     <div class="arrows">
       <!-- Arrow Left -->
-      <button
-        class="arrow left"
-        aria-label="Previous image"
-        @click="selectedIndex = (selectedIndex - 1 + items.length) % items.length"
-      >
+      <button class="arrow left" aria-label="Previous image" @click="showPrevious">
         <icon-arrow-left />
       </button>
       <!-- Arrow Right -->
-      <button
-        class="arrow right"
-        aria-label="Next image"
-        @click="selectedIndex = (selectedIndex + 1) % items.length"
-      >
+      <button class="arrow right" aria-label="Next image" @click="showNext">
         <icon-arrow-right />
       </button>
     </div>
@@ -78,6 +76,15 @@ const selectedIndex = ref(0)
 
 // Computed
 const selectedItem = computed(() => props.items[selectedIndex.value])
+
+// Functions
+function showPrevious() {
+  selectedIndex.value = (selectedIndex.value - 1 + props.items.length) % props.items.length
+}
+
+function showNext() {
+  selectedIndex.value = (selectedIndex.value + 1) % props.items.length
+}
 </script>
 
 <style lang="scss" scoped>
@@ -207,6 +214,10 @@ const selectedItem = computed(() => props.items[selectedIndex.value])
     @media (min-width: 1024px) {
       display: flex;
     }
+  }
+
+  &:focus {
+    outline: none;
   }
 
   @media (min-width: 1024px) {
