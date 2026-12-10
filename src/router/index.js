@@ -1,5 +1,4 @@
 import { createRouter, createWebHistory } from 'vue-router'
-
 // Components
 import AroundTown from '@/views/AroundTown.vue'
 import MessagesBoard from '@/views/MessagesBoard.vue'

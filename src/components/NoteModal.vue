@@ -58,10 +58,8 @@
 // Components
 import PageHeader from '@/components/PageHeader.vue'
 import ButtonGeneric from '@/components/ButtonGeneric.vue'
-
 // Data
 import { data } from '@/assets/data/views/theBreakfast'
-
 // Vue
 import { ref, onMounted, onUnmounted } from 'vue'
 
@@ -83,6 +81,8 @@ function handleButtonSecondaryClick() {
 function handleKeydown(event) {
   if (event.key === 'Escape') emit('hideModal')
 }
+
+// Lifecycle
 onMounted(() => {
   window.addEventListener('keydown', handleKeydown)
   // move the focus into the modal so keyboard users can start typing right away

@@ -27,10 +27,8 @@
 // Components
 import MessageItem from '@/components/messages/MessageItem.vue'
 import ButtonGeneric from '@/components/ButtonGeneric.vue'
-
 // Vue
 import { computed, onMounted, ref, watch } from 'vue'
-
 // Store
 import { useMessagesStore } from '@/store/messagesStore'
 const messagesStore = useMessagesStore()
@@ -44,7 +42,6 @@ const isInputValid = computed(() => {
   return Boolean(userMessage.value.trim().length)
 })
 
-// Functions
 function handleBlur() {
   if (!isInputValid.value) userMessage.value = ''
 }

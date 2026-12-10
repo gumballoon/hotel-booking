@@ -57,7 +57,6 @@
 // Components
 import ButtonGeneric from '@/components/ButtonGeneric.vue'
 import ToastGeneric from '@/components/ToastGeneric.vue'
-
 // Vue
 import { ref } from 'vue'
 

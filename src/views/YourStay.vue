@@ -33,10 +33,8 @@ import PageHeader from '@/components/PageHeader.vue'
 import CardList from '@/components/cards/CardList.vue'
 import CardHost from '@/components/cards/CardHost.vue'
 import CardGroup from '@/components/cards/CardGroup.vue'
-
 // Assets
 import iconSparkle from '@/assets/images/icon-sparkle.svg?component'
-
 // Data
 import { data } from '@/assets/data/views/yourStay'
 </script>

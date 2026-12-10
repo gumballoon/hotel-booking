@@ -20,17 +20,12 @@
 /*************************************************
  *                 I M P O R T S                  *
  *************************************************/
-// Components
-
 // Vue
 import { ref, watch } from 'vue'
-
 // Axios
 import axios from 'axios'
-
 // Data
 import { weatherCodes, windGroups } from '@/assets/data/components/weatherData'
-
 // Icons
 const icons = import.meta.glob('/src/assets/images/icon-weather-*.svg', {
   eager: true,

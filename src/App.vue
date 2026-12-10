@@ -36,19 +36,15 @@
 // Components
 import NavBar from '@/components/nav/NavBar.vue'
 import ToastGeneric from '@/components/ToastGeneric.vue'
-
 // Vue & Vue Router
 import { ref, watch } from 'vue'
 import { useRoute } from 'vue-router'
 const route = useRoute()
-
 // Data
 import { data as messagesData } from '@/assets/data/views/messagesBoard'
-
 // Store
 import { useMessagesStore } from '@/store/messagesStore'
 const messagesStore = useMessagesStore()
-
 // Assets
 import logo from '@/assets/images/logo.svg'
 import { navEntries } from '@/assets/data/components/navEntries.js'

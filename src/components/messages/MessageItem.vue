@@ -17,11 +17,8 @@
 /*************************************************
  *                 I M P O R T S                  *
  *************************************************/
-// Components
-
 // Vue
 import { computed } from 'vue'
-
 // Assets
 import dateFormat from 'dateformat'
 

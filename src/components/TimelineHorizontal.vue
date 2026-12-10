@@ -51,7 +51,6 @@
  *************************************************/
 // Vue
 import { ref, watch, onMounted, onUnmounted } from 'vue'
-
 // Assets
 import iconSparkle from '@/assets/images/icon-sparkle.svg?component'
 

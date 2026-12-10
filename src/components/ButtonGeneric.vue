@@ -12,7 +12,6 @@
 <script setup>
 // Assets
 import iconClose from '@/assets/images/icon-close.svg'
-
 // Vue
 import { computed } from 'vue'
 

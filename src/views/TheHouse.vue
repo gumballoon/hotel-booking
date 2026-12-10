@@ -30,7 +30,6 @@ import CarouselGeneric from '@/components/CarouselGeneric.vue'
 import CardList from '@/components/cards/CardList.vue'
 import CardHost from '@/components/cards/CardHost.vue'
 import CardTab from '@/components/cards/CardTab.vue'
-
 // Data
 import { data } from '@/assets/data/views/theHouse'
 </script>

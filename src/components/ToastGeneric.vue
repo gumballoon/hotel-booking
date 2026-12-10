@@ -16,11 +16,8 @@
 /*************************************************
  *                 I M P O R T S                  *
  *************************************************/
-// Components
-
 // Assets
 import IconCheckmark from '@/assets/images/icon-checkmark.svg?component'
-
 // Vue
 import { ref, onMounted } from 'vue'
 
@@ -44,6 +41,7 @@ const emit = defineEmits(['hideToast'])
 // Ref
 const showToast = ref(true)
 
+// Lifecycle
 onMounted(() => {
   showToast.value = true
   setTimeout(() => {

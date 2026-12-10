@@ -23,7 +23,6 @@ import PageHeader from '@/components/PageHeader.vue'
 import CardHost from '@/components/cards/CardHost.vue'
 import CardGroup from '@/components/cards/CardGroup.vue'
 import TimelineHorizontal from '@/components/TimelineHorizontal.vue'
-
 // Data
 import { data } from '@/assets/data/views/aroundTown'
 </script>

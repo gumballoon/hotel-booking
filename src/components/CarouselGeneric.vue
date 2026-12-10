@@ -49,11 +49,8 @@
 /*************************************************
  *                 I M P O R T S                  *
  *************************************************/
-// Components
-
 // Vue
 import { ref, computed } from 'vue'
-
 // Assets
 import iconArrowLeft from '@/assets/images/icon-arrow-left.svg?component'
 import iconArrowRight from '@/assets/images/icon-arrow-right.svg?component'

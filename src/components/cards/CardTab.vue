@@ -62,10 +62,8 @@
  *************************************************/
 // Components
 import ButtonGeneric from '@/components/ButtonGeneric.vue'
-
 // Vue
 import { ref, computed } from 'vue'
-
 // Assets
 import iconSparkle from '@/assets/images/icon-sparkle.svg?component'
 

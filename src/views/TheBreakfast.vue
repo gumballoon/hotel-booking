@@ -38,10 +38,8 @@ import CarouselGeneric from '@/components/CarouselGeneric.vue'
 import CardList from '@/components/cards/CardList.vue'
 import CardHost from '@/components/cards/CardHost.vue'
 import ToastGeneric from '@/components/ToastGeneric.vue'
-
 // Vue
 import { ref } from 'vue'
-
 // Data
 import { data } from '@/assets/data/views/theBreakfast'
 
