@@ -93,6 +93,7 @@ function handleResize() {
   positionX.value = clampPosition(positionX.value)
 }
 
+// Lifecycle
 onMounted(() => window.addEventListener('resize', handleResize))
 onUnmounted(() => window.removeEventListener('resize', handleResize))
 

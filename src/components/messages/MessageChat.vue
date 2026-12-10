@@ -82,6 +82,7 @@ watch(
   { flush: 'post' },
 )
 
+// Lifecycle
 onMounted(() => {
   messagesStore.resetNotifications()
   scrollToTheForm()
