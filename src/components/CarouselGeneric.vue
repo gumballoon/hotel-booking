@@ -121,6 +121,7 @@ function showNext() {
 
       user-select: none;
       transition: all ease-in-out 0.25s;
+      cursor: pointer;
 
       svg {
         width: 1.25rem;
@@ -132,7 +133,17 @@ function showNext() {
         }
       }
 
-      cursor: pointer;
+      &.left:active {
+        transform: translateX(-0.5rem);
+      }
+
+      &.right:active {
+        transform: translateX(0.5rem);
+      }
+
+      &:focus-visible {
+        outline: none;
+      }
 
       @media (hover: hover) {
         &:hover {
@@ -142,14 +153,6 @@ function showNext() {
             }
           }
         }
-      }
-
-      &.left:active {
-        transform: translateX(-0.5rem);
-      }
-
-      &.right:active {
-        transform: translateX(0.5rem);
       }
     }
   }
