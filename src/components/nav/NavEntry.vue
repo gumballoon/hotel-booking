@@ -100,6 +100,10 @@ const emit = defineEmits(['clicked'])
     }
   }
 
+  &:focus-visible {
+    outline: none;
+  }
+
   @media (hover: hover) and (pointer: fine) {
     &:hover {
       background-color: $neutral-50;
