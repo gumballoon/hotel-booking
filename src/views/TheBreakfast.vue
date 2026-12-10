@@ -48,7 +48,6 @@ const showNoteModal = ref(false)
 const showToast = ref(false)
 const toastLabel = ref('')
 
-// Functions
 function handleToast(label) {
   if (label) {
     toastLabel.value = label

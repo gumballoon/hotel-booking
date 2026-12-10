@@ -74,7 +74,6 @@ const selectedIndex = ref(0)
 // Computed
 const selectedItem = computed(() => props.items[selectedIndex.value])
 
-// Functions
 function showPrevious() {
   selectedIndex.value = (selectedIndex.value - 1 + props.items.length) % props.items.length
 }
