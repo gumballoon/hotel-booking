@@ -124,6 +124,7 @@ onUnmounted(() => window.removeEventListener('keydown', handleKeydown))
       padding: 0.5rem 0.75rem;
       border-color: transparent;
       border-radius: 10px;
+      resize: none;
 
       @include DMSans-400-Regular;
 
